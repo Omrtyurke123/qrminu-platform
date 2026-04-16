@@ -1,8 +1,77 @@
-body{
-    margin:0;
+
+/* Reset بسيط */
+* {
+    margin: 0;
     padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
-img{
-    height: 100vh;
-    width: 100%;
+
+body {
+    background: linear-gradient(135deg, #f5f7fa, #e4ecf7);
+    color: #222;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* العنوان */
+h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+h2 {
+    font-size: 1.1rem;
+    font-weight: 400;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+/* الحاويات */
+.links,
+.pages {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+/* الروابط */
+a {
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    background: white;
+    color: #2c3e50;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+    min-width: 120px;
+    font-weight: 500;
+}
+
+/* hover effect */
+a:hover {
+    transform: translateY(-3px);
+    background: #2c3e50;
+    color: white;
+}
+
+/* تحسين للموبايل */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    a {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .links,
+    .pages {
+        flex-direction: column;
+        align-items: center;
+    }
 }
